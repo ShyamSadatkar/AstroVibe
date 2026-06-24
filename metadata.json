@@ -1,0 +1,9 @@
+{
+  "name": "AstroVibe: Personal Destiny & Growth",
+  "description": "Comprehensive astrology, life predictions, meditation, goal tracking, and community support app with personalized remedies and health guidance.",
+  "requestFramePermissions": [
+    "geolocation",
+    "notifications"
+  ],
+  "majorCapabilities": []
+}
